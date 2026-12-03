@@ -19,6 +19,3 @@ python3 -m unittest -v tests_rectangle test_wordcount
 
 На Windows вместо `python3` можно использовать `py -3`. Тесты WordCount сами компилируют `main.cpp` во временной папке. При успешном запуске в конце вывода появятся `Ran 43 tests` и `OK`.
 
-## Результаты в GitHub Actions
-
-Во вкладке **Actions** открой **Unit tests** и выбери нужный коммит. На странице запуска отображаются две проверки — **Tests (ubuntu-latest)** и **Tests (windows-latest)**. Чтобы посмотреть результат каждого теста, открой проверку и разверни шаг **Run unit tests**.
